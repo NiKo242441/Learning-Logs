@@ -1,2 +1,2 @@
 # Learning-Logs
-This is personal repository for store learning logs
+This is a personal repository for storing my learning logs
